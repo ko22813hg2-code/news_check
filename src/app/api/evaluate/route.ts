@@ -10,9 +10,9 @@ const ai = new GoogleGenAI({
 
 // 混雑（503）時に自動で次の無料枠モデルへ切り替えるフォールバック順
 const FALLBACK_MODELS = [
+  "gemini-3.8-flash",
   "gemini-2.5-flash",
   "gemini-2.5-flash-lite",
-  "gemini-2.0-flash",
 ];
 
 const RATE_LIMIT_MAX = Number(process.env.RATE_LIMIT_MAX_PER_HOUR || 10);
